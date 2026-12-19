@@ -1,0 +1,220 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --bg-primary: #050713;
+  --bg-secondary: #0b1024;
+  --accent-purple: #8055ff;
+  --accent-blue: #287bff;
+  --accent-cyan: #00e5ff;
+  --text-primary: #f5f7ff;
+  --text-secondary: #a5aec8;
+}
+
+html {
+  background-color: #050713;
+  color: #f5f7ff;
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  background-color: #050713;
+  color: #f5f7ff;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  overflow-x: clip;
+  margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+}
+
+/* Offset anchor scrolling for fixed navbar */
+section[id] {
+  scroll-margin-top: 5.5rem;
+}
+
+/* Controlled futuristic glass card */
+.cosmos-panel {
+  background: linear-gradient(
+    145deg,
+    rgba(11, 16, 36, 0.88) 0%,
+    rgba(5, 7, 19, 0.92) 100%
+  );
+  border: 1px solid rgba(165, 174, 200, 0.16);
+  box-shadow:
+    0 18px 48px -20px rgba(0, 0, 0, 0.85),
+    inset 0 1px 0 0 rgba(245, 247, 255, 0.06);
+}
+
+.cosmos-panel-interactive {
+  transition:
+    transform 260ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 260ms ease,
+    box-shadow 260ms ease;
+}
+
+.cosmos-panel-interactive:hover {
+  transform: translateY(-3px);
+  border-color: rgba(0, 229, 255, 0.38);
+  box-shadow:
+    0 22px 54px -22px rgba(40, 123, 255, 0.3),
+    0 0 28px -12px rgba(128, 85, 255, 0.25),
+    inset 0 1px 0 0 rgba(0, 229, 255, 0.14);
+}
+
+/* Lightweight CSS starfield & orbital animations */
+@keyframes cosmos-spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes cosmos-spin-reverse {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes cosmos-pulse-soft {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.85;
+    transform: scale(1.04);
+  }
+}
+
+@keyframes cosmos-float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+.animate-orbit-slow {
+  animation: cosmos-spin-slow 38s linear infinite;
+}
+
+.animate-orbit-reverse {
+  animation: cosmos-spin-reverse 28s linear infinite;
+}
+
+.animate-pulse-soft {
+  animation: cosmos-pulse-soft 6s ease-in-out infinite;
+}
+
+.animate-float-gentle {
+  animation: cosmos-float 5.5s ease-in-out infinite;
+}
+
+@keyframes cosmos-portal-progress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes cosmos-portal-core {
+  0%,
+  100% {
+    transform: scale(0.96);
+    box-shadow:
+      0 0 38px rgba(0, 229, 255, 0.28),
+      inset 0 0 22px rgba(128, 85, 255, 0.4);
+  }
+  50% {
+    transform: scale(1.06);
+    box-shadow:
+      0 0 64px rgba(0, 229, 255, 0.46),
+      inset 0 0 30px rgba(128, 85, 255, 0.55);
+  }
+}
+
+.animate-portal-progress {
+  animation: cosmos-portal-progress 1.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-portal-core {
+  animation: cosmos-portal-core 1.8s ease-in-out infinite;
+}
+
+/* Lightweight native reveal animation for mobile & tablet */
+.reveal-pending {
+  opacity: 0;
+  transform: translateY(16px);
+  transition:
+    opacity 450ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 450ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Respect accessibility reduced-motion strictly */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-orbit-slow,
+  .animate-orbit-reverse,
+  .animate-pulse-soft,
+  .animate-float-gentle,
+  .animate-portal-progress,
+  .animate-portal-core,
+  .cosmos-panel-interactive,
+  .reveal-pending {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+}
+
+/* Focus ring clarity for keyboard users */
+:focus-visible {
+  outline: 2px solid #00e5ff;
+  outline-offset: 3px;
+}
+
+/* Subtle custom scrollbar on dark background */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050713;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1b2447;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #287bff;
+}
