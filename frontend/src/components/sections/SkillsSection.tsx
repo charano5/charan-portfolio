@@ -84,8 +84,8 @@ export function SkillsSection() {
               onClick={() => setActiveFilter('all')}
               className={`min-h-[40px] rounded-full px-4 py-1.5 text-xs font-medium transition-colors ${
                 activeFilter === 'all'
-                  ? 'bg-[#00E5FF] font-semibold text-[#050713]'
-                  : 'border border-[#A5AEC8]/20 bg-[#0B1024]/85 text-[#A5AEC8] hover:text-[#F5F7FF]'
+                  ? 'bg-[#FFB732] font-semibold text-[#040206]'
+                  : 'border border-[#C4B2BA]/20 bg-[#120912]/85 text-[#C4B2BA] hover:text-[#FFF8F0]'
               }`}
             >
               All Galaxies
@@ -104,8 +104,8 @@ export function SkillsSection() {
                   }}
                   className={`min-h-[40px] rounded-full px-4 py-1.5 text-xs font-medium transition-colors ${
                     selected
-                      ? 'border border-[#00E5FF]/60 bg-[#0B1024] font-semibold text-[#00E5FF] shadow-[0_0_18px_rgba(0,229,255,0.18)]'
-                      : 'border border-[#A5AEC8]/20 bg-[#0B1024]/85 text-[#A5AEC8] hover:text-[#F5F7FF]'
+                      ? 'border border-[#FFB732]/60 bg-[#120912] font-semibold text-[#FFB732] shadow-[0_0_18px_rgba(255,183,50,0.18)]'
+                      : 'border border-[#C4B2BA]/20 bg-[#120912]/85 text-[#C4B2BA] hover:text-[#FFF8F0]'
                   }`}
                 >
                   {domain.title}
@@ -129,9 +129,9 @@ export function SkillsSection() {
               >
                 <defs>
                   <radialGradient id="skillSunGlow" cx="50%" cy="50%" r="50%">
-                    <stop offset="0%" stopColor="#00E5FF" stopOpacity="0.45" />
-                    <stop offset="48%" stopColor="#8055FF" stopOpacity="0.22" />
-                    <stop offset="100%" stopColor="#050713" stopOpacity="0" />
+                    <stop offset="0%" stopColor="#FFB732" stopOpacity="0.45" />
+                    <stop offset="48%" stopColor="#D11D53" stopOpacity="0.22" />
+                    <stop offset="100%" stopColor="#040206" stopOpacity="0" />
                   </radialGradient>
                 </defs>
                 <circle cx={MAP_CENTER} cy={MAP_CENTER} r="92" fill="url(#skillSunGlow)" />
@@ -156,9 +156,9 @@ export function SkillsSection() {
               </svg>
 
               {/* Central AI Core */}
-              <div className="pointer-events-none absolute left-1/2 top-1/2 z-10 flex h-[74px] w-[74px] -translate-x-1/2 -translate-y-1/2 flex-col items-center justify-center rounded-full border border-[#00E5FF]/50 bg-[#050713] shadow-[0_0_32px_rgba(0,229,255,0.28)]">
-                <Orbit className="h-4 w-4 text-[#00E5FF]" aria-hidden="true" />
-                <span className="mt-1 font-mono text-[10px] font-semibold uppercase tracking-wider text-[#F5F7FF]">
+              <div className="pointer-events-none absolute left-1/2 top-1/2 z-10 flex h-[74px] w-[74px] -translate-x-1/2 -translate-y-1/2 flex-col items-center justify-center rounded-full border border-[#FFB732]/50 bg-[#040206] shadow-[0_0_32px_rgba(255,183,50,0.28)]">
+                <Orbit className="h-4 w-4 text-[#FFB732]" aria-hidden="true" />
+                <span className="mt-1 font-mono text-[10px] font-semibold uppercase tracking-wider text-[#FFF8F0]">
                   AI Core
                 </span>
               </div>
@@ -198,10 +198,10 @@ export function SkillsSection() {
                       }`}
                     >
                       <span
-                        className={`flex max-w-[136px] items-center gap-1.5 rounded-2xl border bg-[#050713]/95 px-2.5 py-1 text-left text-[11px] font-medium leading-tight text-[#F5F7FF] shadow-md transition-colors duration-150 ${
+                        className={`flex max-w-[136px] items-center gap-1.5 rounded-2xl border bg-[#040206]/95 px-2.5 py-1 text-left text-[11px] font-medium leading-tight text-[#FFF8F0] shadow-md transition-colors duration-150 ${
                           isSelected
-                            ? 'border-[#00E5FF]/70 shadow-[0_0_16px_rgba(0,229,255,0.22)]'
-                            : 'border-[#A5AEC8]/25 group-hover:border-[#00E5FF]/60'
+                            ? 'border-[#FFB732]/70 shadow-[0_0_16px_rgba(255,183,50,0.22)]'
+                            : 'border-[#C4B2BA]/25 group-hover:border-[#FFB732]/60'
                         }`}
                       >
                         <span
@@ -216,7 +216,7 @@ export function SkillsSection() {
                         />
                         <span
                           className={
-                            isSelected ? 'text-[#00E5FF] font-semibold' : ''
+                            isSelected ? 'text-[#FFB732] font-semibold' : ''
                           }
                         >
                           {skill.name}
@@ -242,30 +242,30 @@ export function SkillsSection() {
                     style={{
                       borderColor: `${activeDomain.accent}55`,
                       color: activeDomain.accent,
-                      backgroundColor: 'rgba(5, 7, 19, 0.85)',
+                      backgroundColor: 'rgba(4, 2, 6, 0.85)',
                     }}
                   >
                     {activeDomain.orbitLabel}
                   </span>
-                  <span className="font-mono text-xs text-[#A5AEC8]">
+                  <span className="font-mono text-xs text-[#C4B2BA]">
                     {selectedSkill.shortTag}
                   </span>
                 </div>
 
-                <h3 className="mt-4 flex min-h-[3.75rem] items-center font-display text-2xl font-bold leading-snug text-[#F5F7FF]">
+                <h3 className="mt-4 flex min-h-[3.75rem] items-center font-display text-2xl font-bold leading-snug text-[#FFF8F0]">
                   {selectedSkill.name}
                 </h3>
 
-                <p className="mt-1 text-xs font-medium uppercase tracking-wider text-[#A5AEC8]">
+                <p className="mt-1 text-xs font-medium uppercase tracking-wider text-[#C4B2BA]">
                   {selectedSkill.categoryLabel}
                 </p>
 
-                <p className="mt-3 min-h-[4.5rem] text-sm leading-relaxed text-[#F5F7FF]/90">
+                <p className="mt-3 min-h-[4.5rem] text-sm leading-relaxed text-[#FFF8F0]/90">
                   {selectedSkill.detail}
                 </p>
               </div>
 
-              <div className="mt-4 border-t border-[#A5AEC8]/15 pt-4 text-xs text-[#A5AEC8]">
+              <div className="mt-4 border-t border-[#C4B2BA]/15 pt-4 text-xs text-[#C4B2BA]">
                 Hover or select any planet in the galaxy to inspect its role in my studies and projects.
               </div>
             </div>
@@ -288,10 +288,10 @@ export function SkillsSection() {
                         style={{ color: domain.accent }}
                         aria-hidden="true"
                       />
-                      <h3 className="font-display text-sm font-semibold text-[#F5F7FF]">
+                      <h3 className="font-display text-sm font-semibold text-[#FFF8F0]">
                         {domain.title}
                       </h3>
-                      <span className="ml-auto font-mono text-[11px] text-[#A5AEC8]">
+                      <span className="ml-auto font-mono text-[11px] text-[#C4B2BA]">
                         {domain.skills.length} nodes
                       </span>
                     </div>
@@ -307,8 +307,8 @@ export function SkillsSection() {
                             onClick={() => setSelectedSkill(skill)}
                             className={`rounded-full px-2.5 py-1 text-xs transition-colors ${
                               isSelected
-                                ? 'bg-[#00E5FF] font-semibold text-[#050713]'
-                                : 'border border-[#A5AEC8]/20 bg-[#050713]/75 text-[#A5AEC8] hover:border-[#00E5FF]/50 hover:text-[#F5F7FF]'
+                                ? 'bg-[#FFB732] font-semibold text-[#040206]'
+                                : 'border border-[#C4B2BA]/20 bg-[#040206]/75 text-[#C4B2BA] hover:border-[#FFB732]/50 hover:text-[#FFF8F0]'
                             }`}
                           >
                             {skill.name}
@@ -339,7 +339,7 @@ export function SkillsSection() {
                 >
                   <div className="flex items-start gap-3">
                     <div
-                      className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl border bg-[#050713]"
+                      className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl border bg-[#040206]"
                       style={{
                         borderColor: `${domain.accent}55`,
                         boxShadow: `0 0 18px ${domain.accent}24`,
@@ -358,10 +358,10 @@ export function SkillsSection() {
                       >
                         {domain.orbitLabel}
                       </p>
-                      <h3 className="mt-0.5 font-display text-lg font-semibold text-[#F5F7FF]">
+                      <h3 className="mt-0.5 font-display text-lg font-semibold text-[#FFF8F0]">
                         {domain.title}
                       </h3>
-                      <p className="mt-1 text-xs leading-relaxed text-[#A5AEC8]">
+                      <p className="mt-1 text-xs leading-relaxed text-[#C4B2BA]">
                         {domain.subtitle}
                       </p>
                     </div>
@@ -379,15 +379,15 @@ export function SkillsSection() {
                           onClick={() => setSelectedSkill(skill)}
                           className={`inline-flex min-h-[44px] items-center gap-2 rounded-full px-3.5 py-2 text-xs font-medium transition-colors sm:text-sm ${
                             isSelected
-                              ? 'bg-[#00E5FF] font-semibold text-[#050713] shadow-[0_0_18px_rgba(0,229,255,0.28)]'
-                              : 'border border-[#A5AEC8]/20 bg-[#050713]/80 text-[#F5F7FF] hover:border-[#00E5FF]/50'
+                              ? 'bg-[#FFB732] font-semibold text-[#040206] shadow-[0_0_18px_rgba(255,183,50,0.28)]'
+                              : 'border border-[#C4B2BA]/20 bg-[#040206]/80 text-[#FFF8F0] hover:border-[#FFB732]/50'
                           }`}
                         >
                           <span
                             aria-hidden="true"
                             className="h-2 w-2 rounded-full"
                             style={{
-                              backgroundColor: isSelected ? '#050713' : domain.accent,
+                              backgroundColor: isSelected ? '#040206' : domain.accent,
                             }}
                           />
                           <span>{skill.name}</span>
@@ -400,17 +400,17 @@ export function SkillsSection() {
                   {domainSelectedSkill && (
                     <div
                       aria-live="polite"
-                      className="mt-4 rounded-2xl border border-[#00E5FF]/30 bg-[#050713]/85 p-4"
+                      className="mt-4 rounded-2xl border border-[#FFB732]/30 bg-[#040206]/85 p-4"
                     >
                       <div className="flex items-center justify-between gap-2">
-                        <span className="font-display text-sm font-semibold text-[#00E5FF]">
+                        <span className="font-display text-sm font-semibold text-[#FFB732]">
                           {domainSelectedSkill.name}
                         </span>
-                        <span className="font-mono text-[11px] uppercase tracking-wider text-[#A5AEC8]">
+                        <span className="font-mono text-[11px] uppercase tracking-wider text-[#C4B2BA]">
                           {domainSelectedSkill.shortTag}
                         </span>
                       </div>
-                      <p className="mt-2 text-xs leading-relaxed text-[#F5F7FF]/90 sm:text-sm">
+                      <p className="mt-2 text-xs leading-relaxed text-[#FFF8F0]/90 sm:text-sm">
                         {domainSelectedSkill.detail}
                       </p>
                     </div>

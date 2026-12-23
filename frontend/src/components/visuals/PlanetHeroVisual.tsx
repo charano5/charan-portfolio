@@ -41,7 +41,7 @@ export function PlanetHeroVisual() {
         className="pointer-events-none absolute inset-6 rounded-full"
         style={{
           background:
-            'radial-gradient(circle, rgba(0,229,255,0.18) 0%, rgba(128,85,255,0.16) 45%, transparent 72%)',
+            'radial-gradient(circle, rgba(255,183,50,0.18) 0%, rgba(209,29,83,0.16) 45%, transparent 72%)',
         }}
       />
       <Suspense fallback={<PlanetStaticVisual />}>

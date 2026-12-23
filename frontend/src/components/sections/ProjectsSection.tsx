@@ -34,7 +34,7 @@ export function ProjectsSection() {
               className="cosmos-panel cosmos-panel-interactive group flex flex-col overflow-hidden rounded-3xl"
             >
               {/* Visual Illustration Frame */}
-              <div className="relative overflow-hidden border-b border-[#A5AEC8]/15 bg-[#050713]">
+              <div className="relative overflow-hidden border-b border-[#C4B2BA]/15 bg-[#040206]">
                 <img
                   src={project.imageSrc}
                   srcSet={project.imageSrcSet}
@@ -50,7 +50,7 @@ export function ProjectsSection() {
 
               {/* Project Body */}
               <div className="flex flex-1 flex-col p-6">
-                <div className="mb-3 inline-flex w-fit items-center gap-2 rounded-full border border-[#A5AEC8]/25 bg-[#050713]/85 px-3 py-1 font-mono text-[11px] text-[#F5F7FF]">
+                <div className="mb-3 inline-flex w-fit items-center gap-2 rounded-full border border-[#C4B2BA]/25 bg-[#040206]/85 px-3 py-1 font-mono text-[11px] text-[#FFF8F0]">
                   <span
                     aria-hidden="true"
                     className="h-2 w-2 rounded-full"
@@ -62,11 +62,11 @@ export function ProjectsSection() {
                   <span>Planet 0{index + 1}</span>
                 </div>
 
-                <h3 className="font-display text-xl font-bold text-[#F5F7FF]">
+                <h3 className="font-display text-xl font-bold text-[#FFF8F0]">
                   {project.title}
                 </h3>
 
-                <p className="mt-3 flex-1 text-sm leading-relaxed text-[#A5AEC8]">
+                <p className="mt-3 flex-1 text-sm leading-relaxed text-[#C4B2BA]">
                   {project.shortDescription}
                 </p>
 
@@ -75,7 +75,7 @@ export function ProjectsSection() {
                   {project.technologies.map((tech) => (
                     <span
                       key={tech}
-                      className="rounded-full border border-[#A5AEC8]/20 bg-[#050713]/80 px-3 py-1 font-mono text-[11px] font-medium text-[#F5F7FF]"
+                      className="rounded-full border border-[#C4B2BA]/20 bg-[#040206]/80 px-3 py-1 font-mono text-[11px] font-medium text-[#FFF8F0]"
                     >
                       {tech}
                     </span>
@@ -83,11 +83,11 @@ export function ProjectsSection() {
                 </div>
 
                 {/* Actions */}
-                <div className="mt-6 flex flex-wrap items-center gap-3 border-t border-[#A5AEC8]/15 pt-5">
+                <div className="mt-6 flex flex-wrap items-center gap-3 border-t border-[#C4B2BA]/15 pt-5">
                   <button
                     type="button"
                     onClick={() => setSelectedProject(project)}
-                    className="inline-flex min-h-[44px] flex-1 items-center justify-center gap-2 rounded-full border border-[#00E5FF]/45 bg-[#050713]/90 px-4 py-2 text-sm font-semibold text-[#00E5FF] transition-colors hover:bg-[#00E5FF] hover:text-[#050713]"
+                    className="inline-flex min-h-[44px] flex-1 items-center justify-center gap-2 rounded-full border border-[#FFB732]/45 bg-[#040206]/90 px-4 py-2 text-sm font-semibold text-[#FFB732] transition-colors hover:bg-[#FFB732] hover:text-[#040206]"
                   >
                     <span>View Details</span>
                     <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
@@ -98,7 +98,7 @@ export function ProjectsSection() {
                       href={project.githubUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full border border-[#A5AEC8]/25 bg-[#0B1024] px-4 py-2 text-sm font-medium text-[#F5F7FF] transition-colors hover:border-[#00E5FF]/50 hover:text-[#00E5FF]"
+                      className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full border border-[#C4B2BA]/25 bg-[#120912] px-4 py-2 text-sm font-medium text-[#FFF8F0] transition-colors hover:border-[#FFB732]/50 hover:text-[#FFB732]"
                     >
                       <span>GitHub</span>
                       <ExternalLink className="h-4 w-4" aria-hidden="true" />

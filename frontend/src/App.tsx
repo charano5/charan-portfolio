@@ -146,10 +146,10 @@ export function App() {
   }, []);
 
   return (
-    <div className="relative min-h-screen bg-[#050713] text-[#F5F7FF]">
+    <div className="relative min-h-screen bg-[#040206] text-[#FFF8F0]">
       <a
         href="#main-content"
-        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-[#00E5FF] focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-[#050713]"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-[#FFB732] focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-[#040206]"
       >
         Skip to main content
       </a>
@@ -176,13 +176,13 @@ export function App() {
         />
       </Suspense>
 
-      <footer className="relative z-10 mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 border-t border-[#A5AEC8]/15 px-4 py-8 text-center text-xs text-[#A5AEC8] sm:flex-row sm:px-6 sm:text-left lg:px-8">
+      <footer className="relative z-10 mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 border-t border-[#C4B2BA]/15 px-4 py-8 text-center text-xs text-[#C4B2BA] sm:flex-row sm:px-6 sm:text-left lg:px-8">
         <p>
           &copy; {new Date().getFullYear()} {RESUME_DATA.identity.name}. All rights reserved.
         </p>
         <a
           href="#home"
-          className="inline-flex min-h-[36px] items-center rounded-full border border-[#A5AEC8]/20 px-4 py-1.5 font-mono text-[11px] uppercase tracking-wider text-[#A5AEC8] transition-colors hover:border-[#00E5FF]/50 hover:text-[#00E5FF]"
+          className="inline-flex min-h-[36px] items-center rounded-full border border-[#C4B2BA]/20 px-4 py-1.5 font-mono text-[11px] uppercase tracking-wider text-[#C4B2BA] transition-colors hover:border-[#FFB732]/50 hover:text-[#FFB732]"
         >
           Back to Orbit Top
         </a>

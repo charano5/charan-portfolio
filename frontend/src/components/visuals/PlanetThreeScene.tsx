@@ -42,10 +42,10 @@ export default function PlanetThreeScene({ onInitFailed }: PlanetThreeSceneProps
     const planetGeometry = new THREE.SphereGeometry(1.42, 32, 32);
     const planetMaterial = new THREE.ShaderMaterial({
       uniforms: {
-        uColorCore: { value: new THREE.Color('#0B1024') },
-        uColorMid: { value: new THREE.Color('#287BFF') },
-        uColorRim: { value: new THREE.Color('#00E5FF') },
-        uColorPurple: { value: new THREE.Color('#8055FF') },
+        uColorCore: { value: new THREE.Color('#120912') },
+        uColorMid: { value: new THREE.Color('#F2541B') },
+        uColorRim: { value: new THREE.Color('#FFB732') },
+        uColorPurple: { value: new THREE.Color('#D11D53') },
       },
       vertexShader: `
         varying vec3 vNormal;
@@ -84,7 +84,7 @@ export default function PlanetThreeScene({ onInitFailed }: PlanetThreeSceneProps
     // Neural icosahedral lattice around planet
     const latticeGeometry = new THREE.IcosahedronGeometry(1.48, 2);
     const latticeMaterial = new THREE.MeshBasicMaterial({
-      color: new THREE.Color('#00E5FF'),
+      color: new THREE.Color('#FFB732'),
       wireframe: true,
       transparent: true,
       opacity: 0.16,
@@ -92,23 +92,23 @@ export default function PlanetThreeScene({ onInitFailed }: PlanetThreeSceneProps
     const latticeMesh = new THREE.Mesh(latticeGeometry, latticeMaterial);
     universeGroup.add(latticeMesh);
 
-    // Primary cyan orbital ring
+    // Primary gold orbital ring
     const ring1Geometry = new THREE.TorusGeometry(2.22, 0.016, 8, 64);
     const ring1Material = new THREE.MeshBasicMaterial({
-      color: new THREE.Color('#00E5FF'),
+      color: new THREE.Color('#FFB732'),
       transparent: true,
-      opacity: 0.55,
+      opacity: 0.58,
     });
     const ring1 = new THREE.Mesh(ring1Geometry, ring1Material);
     ring1.rotation.set(Math.PI * 0.38, Math.PI * 0.14, 0);
     universeGroup.add(ring1);
 
-    // Secondary purple orbital ring
+    // Secondary crimson-magenta orbital ring
     const ring2Geometry = new THREE.TorusGeometry(2.55, 0.012, 8, 64);
     const ring2Material = new THREE.MeshBasicMaterial({
-      color: new THREE.Color('#8055FF'),
+      color: new THREE.Color('#D11D53'),
       transparent: true,
-      opacity: 0.42,
+      opacity: 0.45,
     });
     const ring2 = new THREE.Mesh(ring2Geometry, ring2Material);
     ring2.rotation.set(-Math.PI * 0.32, Math.PI * 0.22, 0.3);
@@ -116,8 +116,8 @@ export default function PlanetThreeScene({ onInitFailed }: PlanetThreeSceneProps
 
     // Satellite nodes mounted on rings
     const satGeometry = new THREE.SphereGeometry(0.065, 16, 16);
-    const satCyanMat = new THREE.MeshBasicMaterial({ color: new THREE.Color('#00E5FF') });
-    const satPurpleMat = new THREE.MeshBasicMaterial({ color: new THREE.Color('#8055FF') });
+    const satCyanMat = new THREE.MeshBasicMaterial({ color: new THREE.Color('#FFB732') });
+    const satPurpleMat = new THREE.MeshBasicMaterial({ color: new THREE.Color('#D11D53') });
 
     const sat1 = new THREE.Mesh(satGeometry, satCyanMat);
     sat1.position.set(2.22, 0, 0);
@@ -141,7 +141,7 @@ export default function PlanetThreeScene({ onInitFailed }: PlanetThreeSceneProps
     const starsGeometry = new THREE.BufferGeometry();
     starsGeometry.setAttribute('position', new THREE.BufferAttribute(starPositions, 3));
     const starsMaterial = new THREE.PointsMaterial({
-      color: new THREE.Color('#A5AEC8'),
+      color: new THREE.Color('#C4B2BA'),
       size: 0.032,
       transparent: true,
       opacity: 0.65,

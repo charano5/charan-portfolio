@@ -143,7 +143,7 @@ export const RESUME_DATA = {
       title: 'Programming',
       subtitle: 'Core languages for AI systems, backend services, data queries, and web structure.',
       orbitLabel: 'Orbit 01 · Languages',
-      accent: '#00E5FF',
+      accent: '#FFB732',
       skills: [
         {
           id: 'python',
@@ -153,7 +153,7 @@ export const RESUME_DATA = {
           shortTag: 'AI & DSA',
           detail:
             'Primary programming language used for Data Structures and Algorithms and for building the AI Tourist Assistant RAG workflow.',
-          accent: '#00E5FF',
+          accent: '#FFB732',
         },
         {
           id: 'java',
@@ -163,7 +163,7 @@ export const RESUME_DATA = {
           shortTag: 'Backend',
           detail:
             'Object-oriented programming language used alongside Spring Boot to develop the Campus Complaint Management System.',
-          accent: '#00E5FF',
+          accent: '#FFB732',
         },
         {
           id: 'sql',
@@ -173,7 +173,7 @@ export const RESUME_DATA = {
           shortTag: 'Databases',
           detail:
             'Structured query language used to store, manage, and track records reliably in relational databases.',
-          accent: '#00E5FF',
+          accent: '#FFB732',
         },
         {
           id: 'html',
@@ -183,7 +183,7 @@ export const RESUME_DATA = {
           shortTag: 'Web Markup',
           detail:
             'Foundational markup language used across web interfaces including the Campus Complaint Management System and Personal Portfolio.',
-          accent: '#00E5FF',
+          accent: '#FFB732',
         },
       ],
     },
@@ -192,7 +192,7 @@ export const RESUME_DATA = {
       title: 'AI and Machine Learning',
       subtitle: 'Foundational intelligence concepts, language understanding, and generative AI architectures.',
       orbitLabel: 'Orbit 02 · Intelligence',
-      accent: '#8055FF',
+      accent: '#D11D53',
       skills: [
         {
           id: 'machine-learning',
@@ -202,7 +202,7 @@ export const RESUME_DATA = {
           shortTag: 'Core AI',
           detail:
             'Foundational study of how intelligent systems learn patterns from data to support real-world problem solving.',
-          accent: '#8055FF',
+          accent: '#D11D53',
         },
         {
           id: 'deep-learning',
@@ -212,7 +212,7 @@ export const RESUME_DATA = {
           shortTag: 'Neural Nets',
           detail:
             'Knowledge of multi-layer neural network principles powering modern perception and language models.',
-          accent: '#8055FF',
+          accent: '#D11D53',
         },
         {
           id: 'nlp',
@@ -222,7 +222,7 @@ export const RESUME_DATA = {
           shortTag: 'Language',
           detail:
             'Understanding how AI systems interpret, process, and respond to everyday human language queries.',
-          accent: '#8055FF',
+          accent: '#D11D53',
         },
         {
           id: 'generative-ai',
@@ -232,7 +232,7 @@ export const RESUME_DATA = {
           shortTag: 'GenAI',
           detail:
             'Exploring generative AI capabilities and applying language-driven models to practical assistant workflows.',
-          accent: '#8055FF',
+          accent: '#D11D53',
         },
         {
           id: 'llms',
@@ -242,7 +242,7 @@ export const RESUME_DATA = {
           shortTag: 'LLMs',
           detail:
             'Connected Large Language Models with structured travel information in the AI Tourist Assistant and tested generated responses.',
-          accent: '#8055FF',
+          accent: '#D11D53',
         },
         {
           id: 'prompt-engineering',
@@ -252,7 +252,7 @@ export const RESUME_DATA = {
           shortTag: 'Prompting',
           detail:
             'Structuring clear inputs and instructions so language models produce relevant, reliable, and well-grounded answers.',
-          accent: '#8055FF',
+          accent: '#D11D53',
         },
         {
           id: 'rag',
@@ -262,7 +262,7 @@ export const RESUME_DATA = {
           shortTag: 'RAG',
           detail:
             'Applied in the AI Tourist Assistant so responses come from collected and organised travel data rather than guesses.',
-          accent: '#8055FF',
+          accent: '#D11D53',
         },
       ],
     },
@@ -271,7 +271,7 @@ export const RESUME_DATA = {
       title: 'Development and Tools',
       subtitle: 'Software engineering fundamentals, backend frameworks, containers, and version control.',
       orbitLabel: 'Orbit 03 · Engineering',
-      accent: '#287BFF',
+      accent: '#F2541B',
       skills: [
         {
           id: 'spring-boot',
@@ -281,7 +281,7 @@ export const RESUME_DATA = {
           shortTag: 'Framework',
           detail:
             'Java framework used to build structured backend workflows and separate student and staff views in the complaint system.',
-          accent: '#287BFF',
+          accent: '#F2541B',
         },
         {
           id: 'oop',
@@ -291,7 +291,7 @@ export const RESUME_DATA = {
           shortTag: 'CS Core',
           detail:
             'Software design principles focused on modular components, clean data modeling, and maintainable problem decomposition.',
-          accent: '#287BFF',
+          accent: '#F2541B',
         },
         {
           id: 'dsa',
@@ -301,7 +301,7 @@ export const RESUME_DATA = {
           shortTag: 'With Python',
           detail:
             'Understanding core data structures and algorithmic problem solving practiced with Python.',
-          accent: '#287BFF',
+          accent: '#F2541B',
         },
         {
           id: 'linux',
@@ -311,7 +311,7 @@ export const RESUME_DATA = {
           shortTag: 'OS & CLI',
           detail:
             'Command-line environment used for software development, tooling, and workspace workflows.',
-          accent: '#287BFF',
+          accent: '#F2541B',
         },
         {
           id: 'docker',
@@ -321,7 +321,7 @@ export const RESUME_DATA = {
           shortTag: 'Containers',
           detail:
             'Container tooling used to package and run software applications in consistent environments.',
-          accent: '#287BFF',
+          accent: '#F2541B',
         },
         {
           id: 'git',
@@ -331,7 +331,7 @@ export const RESUME_DATA = {
           shortTag: 'Versioning',
           detail:
             'Distributed version control used to track project updates and iterative code changes.',
-          accent: '#287BFF',
+          accent: '#F2541B',
         },
         {
           id: 'github',
@@ -341,7 +341,7 @@ export const RESUME_DATA = {
           shortTag: 'Collaboration',
           detail:
             'Code hosting and portfolio version management used for maintaining and sharing software projects.',
-          accent: '#287BFF',
+          accent: '#F2541B',
         },
       ],
     },
@@ -403,7 +403,7 @@ export const RESUME_DATA = {
       imageSrcSet: '/images/projects/project-tourist-sm.webp 480w, /images/projects/project-tourist.webp 800w',
       imageAlt:
         'AI Tourist Assistant web interface showing natural-language trip planning and Retrieval-Augmented Generation recommendations',
-      planetAccent: '#00E5FF',
+      planetAccent: '#FFB732',
     },
     {
       id: 'campus-complaint-management',
@@ -465,7 +465,7 @@ export const RESUME_DATA = {
       imageSrcSet: '/images/projects/project-campus-sm.webp 480w, /images/projects/project-campus.webp 800w',
       imageAlt:
         'Campus Complaint Management System web dashboard with separate student complaint submission portal and staff status table',
-      planetAccent: '#287BFF',
+      planetAccent: '#F2541B',
     },
     {
       id: 'personal-portfolio',
@@ -523,7 +523,7 @@ export const RESUME_DATA = {
       imageSrcSet: '/images/projects/project-portfolio-sm.webp 480w, /images/projects/project-portfolio.webp 800w',
       imageAlt:
         'Personal Portfolio website home view featuring interactive 3D AI universe planet and navigation',
-      planetAccent: '#8055FF',
+      planetAccent: '#D11D53',
     },
   ] as ProjectEntry[],
   education: [
@@ -533,21 +533,23 @@ export const RESUME_DATA = {
       credential: 'B.Tech – Artificial Intelligence',
       period: '2025–2029',
       score: 'CGPA: 8.4',
-      accent: '#00E5FF',
+      accent: '#FFB732',
     },
     {
       id: 'sri-chaitanya',
       institution: 'Sri Chaitanya Junior College, Chittoor',
       credential: 'Class 12',
+      period: '2023–2025',
       score: '81.2%',
-      accent: '#287BFF',
+      accent: '#F2541B',
     },
     {
       id: 'keshava-reddy',
       institution: 'Keshava Reddy School, Chittoor',
       credential: 'Class 10',
+      period: '2022–2023',
       score: '66%',
-      accent: '#8055FF',
+      accent: '#D11D53',
     },
   ] as EducationEntry[],
   experience: [
@@ -578,7 +580,7 @@ export const RESUME_DATA = {
         'Certificate of Completion awarded to Charan Sai for AI Fluency: Framework & Foundations by Anthropic',
       imageWidth: 678,
       imageHeight: 515,
-      accent: '#00E5FF',
+      accent: '#FFB732',
     },
     {
       id: 'openai-ai-certificate',
@@ -595,7 +597,7 @@ export const RESUME_DATA = {
         'OpenAI Academy Course Completion Certificate awarded to Charan Sai for AI Foundations on July 13, 2026',
       imageWidth: 610,
       imageHeight: 410,
-      accent: '#8055FF',
+      accent: '#D11D53',
     },
     {
       id: 'ibm-beginning-ai',
@@ -612,7 +614,7 @@ export const RESUME_DATA = {
         'IBM SkillsBuild certificate awarded to Charan Sai for Getting Started with Artificial Intelligence on Feb 02, 2026',
       imageWidth: 1118,
       imageHeight: 838,
-      accent: '#287BFF',
+      accent: '#F2541B',
     },
   ] as CertificationEntry[],
   contact: {

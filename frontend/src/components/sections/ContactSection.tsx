@@ -57,7 +57,7 @@ export function ContactSection({ onViewResume }: ContactSectionProps) {
             className="pointer-events-none absolute -left-16 -top-16 h-56 w-56 rounded-full opacity-25"
             style={{
               background:
-                'radial-gradient(circle, rgba(0,229,255,0.35) 0%, transparent 72%)',
+                'radial-gradient(circle, rgba(255,183,50,0.34) 0%, transparent 72%)',
             }}
           />
           <div
@@ -65,13 +65,13 @@ export function ContactSection({ onViewResume }: ContactSectionProps) {
             className="pointer-events-none absolute -bottom-16 -right-16 h-56 w-56 rounded-full opacity-25"
             style={{
               background:
-                'radial-gradient(circle, rgba(128,85,255,0.38) 0%, transparent 72%)',
+                'radial-gradient(circle, rgba(209,29,83,0.38) 0%, transparent 72%)',
             }}
           />
 
           {/* Final Inspiring Quote */}
           <div className="relative mx-auto max-w-2xl text-center">
-            <p className="font-display text-xl font-semibold leading-snug text-[#F5F7FF] sm:text-2xl md:text-3xl">
+            <p className="font-display text-xl font-semibold leading-snug text-[#FFF8F0] sm:text-2xl md:text-3xl">
               &ldquo;{RESUME_DATA.contact.closingMessage}&rdquo;
             </p>
           </div>
@@ -80,7 +80,7 @@ export function ContactSection({ onViewResume }: ContactSectionProps) {
           <div className="relative mt-8 flex flex-wrap items-center justify-center gap-3 sm:gap-4">
             <a
               href={RESUME_DATA.contact.emailHref}
-              className="inline-flex min-h-[48px] items-center justify-center gap-2.5 rounded-full bg-[#00E5FF] px-6 py-3 text-sm font-semibold text-[#050713] shadow-[0_0_26px_rgba(0,229,255,0.28)] transition-transform duration-200 hover:-translate-y-0.5 hover:bg-[#33ECFF]"
+              className="inline-flex min-h-[48px] items-center justify-center gap-2.5 rounded-full bg-[#FFB732] px-6 py-3 text-sm font-semibold text-[#040206] shadow-[0_0_26px_rgba(255,183,50,0.28)] transition-transform duration-200 hover:-translate-y-0.5 hover:bg-[#FFCA5C]"
             >
               <Send className="h-4 w-4" aria-hidden="true" />
               <span>Email Me</span>
@@ -90,30 +90,30 @@ export function ContactSection({ onViewResume }: ContactSectionProps) {
               href={RESUME_DATA.contact.githubUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex min-h-[48px] items-center justify-center gap-2.5 rounded-full border border-[#A5AEC8]/25 bg-[#050713]/85 px-6 py-3 text-sm font-semibold text-[#F5F7FF] transition-colors hover:border-[#00E5FF]/60 hover:text-[#00E5FF]"
+              className="inline-flex min-h-[48px] items-center justify-center gap-2.5 rounded-full border border-[#C4B2BA]/25 bg-[#040206]/85 px-6 py-3 text-sm font-semibold text-[#FFF8F0] transition-colors hover:border-[#FFB732]/60 hover:text-[#FFB732]"
             >
               <Github className="h-4 w-4" aria-hidden="true" />
               <span>GitHub</span>
-              <ExternalLink className="h-3.5 w-3.5 text-[#A5AEC8]" aria-hidden="true" />
+              <ExternalLink className="h-3.5 w-3.5 text-[#C4B2BA]" aria-hidden="true" />
             </a>
 
             <a
               href={RESUME_DATA.contact.linkedinUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex min-h-[48px] items-center justify-center gap-2.5 rounded-full border border-[#A5AEC8]/25 bg-[#050713]/85 px-6 py-3 text-sm font-semibold text-[#F5F7FF] transition-colors hover:border-[#287BFF]/70 hover:text-[#00E5FF]"
+              className="inline-flex min-h-[48px] items-center justify-center gap-2.5 rounded-full border border-[#C4B2BA]/25 bg-[#040206]/85 px-6 py-3 text-sm font-semibold text-[#FFF8F0] transition-colors hover:border-[#F2541B]/70 hover:text-[#FFB732]"
             >
-              <Linkedin className="h-4 w-4 text-[#287BFF]" aria-hidden="true" />
+              <Linkedin className="h-4 w-4 text-[#F2541B]" aria-hidden="true" />
               <span>LinkedIn</span>
-              <ExternalLink className="h-3.5 w-3.5 text-[#A5AEC8]" aria-hidden="true" />
+              <ExternalLink className="h-3.5 w-3.5 text-[#C4B2BA]" aria-hidden="true" />
             </a>
 
             <button
               type="button"
               onClick={onViewResume}
-              className="inline-flex min-h-[48px] items-center justify-center gap-2.5 rounded-full border border-[#8055FF]/50 bg-[#050713]/85 px-6 py-3 text-sm font-semibold text-[#F5F7FF] transition-colors hover:border-[#00E5FF]/60 hover:text-[#00E5FF]"
+              className="inline-flex min-h-[48px] items-center justify-center gap-2.5 rounded-full border border-[#D11D53]/50 bg-[#040206]/85 px-6 py-3 text-sm font-semibold text-[#FFF8F0] transition-colors hover:border-[#FFB732]/60 hover:text-[#FFB732]"
             >
-              <FileText className="h-4 w-4 text-[#00E5FF]" aria-hidden="true" />
+              <FileText className="h-4 w-4 text-[#FFB732]" aria-hidden="true" />
               <span>View Resume</span>
             </button>
           </div>
@@ -121,9 +121,9 @@ export function ContactSection({ onViewResume }: ContactSectionProps) {
           {/* Direct Channels Grid */}
           <div className="relative mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {/* Email Card */}
-            <div className="flex flex-col justify-between rounded-2xl border border-[#A5AEC8]/15 bg-[#050713]/80 p-4">
+            <div className="flex flex-col justify-between rounded-2xl border border-[#C4B2BA]/15 bg-[#040206]/80 p-4">
               <div className="flex items-center justify-between">
-                <span className="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-wider text-[#00E5FF]">
+                <span className="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-wider text-[#FFB732]">
                   <Mail className="h-3.5 w-3.5" aria-hidden="true" />
                   Email
                 </span>
@@ -131,11 +131,11 @@ export function ContactSection({ onViewResume }: ContactSectionProps) {
                   type="button"
                   onClick={handleCopyEmail}
                   aria-label="Copy email address"
-                  className="inline-flex min-h-[32px] items-center gap-1 rounded-full border border-[#A5AEC8]/20 px-2.5 text-[11px] text-[#A5AEC8] transition-colors hover:border-[#00E5FF]/50 hover:text-[#F5F7FF]"
+                  className="inline-flex min-h-[32px] items-center gap-1 rounded-full border border-[#C4B2BA]/20 px-2.5 text-[11px] text-[#C4B2BA] transition-colors hover:border-[#FFB732]/50 hover:text-[#FFF8F0]"
                 >
                   {copied ? (
                     <>
-                      <Check className="h-3 w-3 text-[#00E5FF]" aria-hidden="true" />
+                      <Check className="h-3 w-3 text-[#FFB732]" aria-hidden="true" />
                       <span>Copied</span>
                     </>
                   ) : (
@@ -148,7 +148,7 @@ export function ContactSection({ onViewResume }: ContactSectionProps) {
               </div>
               <a
                 href={RESUME_DATA.contact.emailHref}
-                className="mt-2.5 break-all text-sm font-medium text-[#F5F7FF] transition-colors hover:text-[#00E5FF]"
+                className="mt-2.5 break-all text-sm font-medium text-[#FFF8F0] transition-colors hover:text-[#FFB732]"
               >
                 {RESUME_DATA.contact.email}
               </a>
@@ -159,13 +159,13 @@ export function ContactSection({ onViewResume }: ContactSectionProps) {
               href={RESUME_DATA.contact.githubUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="group flex flex-col justify-between rounded-2xl border border-[#A5AEC8]/15 bg-[#050713]/80 p-4 transition-colors hover:border-[#00E5FF]/45"
+              className="group flex flex-col justify-between rounded-2xl border border-[#C4B2BA]/15 bg-[#040206]/80 p-4 transition-colors hover:border-[#FFB732]/45"
             >
-              <span className="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-wider text-[#8055FF]">
+              <span className="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-wider text-[#D11D53]">
                 <Github className="h-3.5 w-3.5" aria-hidden="true" />
                 GitHub
               </span>
-              <span className="mt-2.5 break-all text-sm font-medium text-[#F5F7FF] transition-colors group-hover:text-[#00E5FF]">
+              <span className="mt-2.5 break-all text-sm font-medium text-[#FFF8F0] transition-colors group-hover:text-[#FFB732]">
                 {RESUME_DATA.contact.githubLabel}
               </span>
             </a>
@@ -175,13 +175,13 @@ export function ContactSection({ onViewResume }: ContactSectionProps) {
               href={RESUME_DATA.contact.linkedinUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="group flex flex-col justify-between rounded-2xl border border-[#A5AEC8]/15 bg-[#050713]/80 p-4 transition-colors hover:border-[#287BFF]/60"
+              className="group flex flex-col justify-between rounded-2xl border border-[#C4B2BA]/15 bg-[#040206]/80 p-4 transition-colors hover:border-[#F2541B]/60"
             >
-              <span className="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-wider text-[#287BFF]">
+              <span className="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-wider text-[#F2541B]">
                 <Linkedin className="h-3.5 w-3.5" aria-hidden="true" />
                 LinkedIn
               </span>
-              <span className="mt-2.5 break-all text-sm font-medium text-[#F5F7FF] transition-colors group-hover:text-[#00E5FF]">
+              <span className="mt-2.5 break-all text-sm font-medium text-[#FFF8F0] transition-colors group-hover:text-[#FFB732]">
                 {RESUME_DATA.contact.linkedinLabel}
               </span>
             </a>
@@ -189,13 +189,13 @@ export function ContactSection({ onViewResume }: ContactSectionProps) {
             {/* Phone Card (from resume) */}
             <a
               href={RESUME_DATA.contact.phoneHref}
-              className="group flex flex-col justify-between rounded-2xl border border-[#A5AEC8]/15 bg-[#050713]/80 p-4 transition-colors hover:border-[#00E5FF]/45"
+              className="group flex flex-col justify-between rounded-2xl border border-[#C4B2BA]/15 bg-[#040206]/80 p-4 transition-colors hover:border-[#FFB732]/45"
             >
-              <span className="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-wider text-[#00E5FF]">
+              <span className="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-wider text-[#FFB732]">
                 <Phone className="h-3.5 w-3.5" aria-hidden="true" />
                 Phone
               </span>
-              <span className="mt-2.5 text-sm font-medium text-[#F5F7FF] transition-colors group-hover:text-[#00E5FF]">
+              <span className="mt-2.5 text-sm font-medium text-[#FFF8F0] transition-colors group-hover:text-[#FFB732]">
                 {RESUME_DATA.contact.phone}
               </span>
             </a>

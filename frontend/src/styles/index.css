@@ -4,25 +4,25 @@
 
 :root {
   color-scheme: dark;
-  --bg-primary: #050713;
-  --bg-secondary: #0b1024;
-  --accent-purple: #8055ff;
-  --accent-blue: #287bff;
-  --accent-cyan: #00e5ff;
-  --text-primary: #f5f7ff;
-  --text-secondary: #a5aec8;
+  --bg-primary: #040206;
+  --bg-secondary: #120912;
+  --accent-crimson: #d11d53;
+  --accent-ember: #f2541b;
+  --accent-gold: #ffb732;
+  --text-primary: #fff8f0;
+  --text-secondary: #c4b2ba;
 }
 
 html {
-  background-color: #050713;
-  color: #f5f7ff;
+  background-color: #040206;
+  color: #fff8f0;
   scroll-behavior: smooth;
   overflow-x: clip;
 }
 
 body {
-  background-color: #050713;
-  color: #f5f7ff;
+  background-color: #040206;
+  color: #fff8f0;
   font-family: 'Inter', system-ui, -apple-system, sans-serif;
   overflow-x: clip;
   margin: 0;
@@ -45,13 +45,13 @@ section[id] {
 .cosmos-panel {
   background: linear-gradient(
     145deg,
-    rgba(11, 16, 36, 0.88) 0%,
-    rgba(5, 7, 19, 0.92) 100%
+    rgba(18, 9, 18, 0.88) 0%,
+    rgba(4, 2, 6, 0.94) 100%
   );
-  border: 1px solid rgba(165, 174, 200, 0.16);
+  border: 1px solid rgba(196, 178, 186, 0.16);
   box-shadow:
     0 18px 48px -20px rgba(0, 0, 0, 0.85),
-    inset 0 1px 0 0 rgba(245, 247, 255, 0.06);
+    inset 0 1px 0 0 rgba(255, 248, 240, 0.06);
 }
 
 .cosmos-panel-interactive {
@@ -63,11 +63,11 @@ section[id] {
 
 .cosmos-panel-interactive:hover {
   transform: translateY(-3px);
-  border-color: rgba(0, 229, 255, 0.38);
+  border-color: rgba(255, 183, 50, 0.42);
   box-shadow:
-    0 22px 54px -22px rgba(40, 123, 255, 0.3),
-    0 0 28px -12px rgba(128, 85, 255, 0.25),
-    inset 0 1px 0 0 rgba(0, 229, 255, 0.14);
+    0 22px 54px -22px rgba(242, 84, 27, 0.28),
+    0 0 28px -12px rgba(209, 29, 83, 0.26),
+    inset 0 1px 0 0 rgba(255, 183, 50, 0.14);
 }
 
 /* Lightweight CSS starfield & orbital animations */
@@ -141,19 +141,19 @@ section[id] {
   100% {
     transform: scale(0.96);
     box-shadow:
-      0 0 38px rgba(0, 229, 255, 0.28),
-      inset 0 0 22px rgba(128, 85, 255, 0.4);
+      0 0 38px rgba(255, 183, 50, 0.28),
+      inset 0 0 22px rgba(209, 29, 83, 0.4);
   }
   50% {
     transform: scale(1.06);
     box-shadow:
-      0 0 64px rgba(0, 229, 255, 0.46),
-      inset 0 0 30px rgba(128, 85, 255, 0.55);
+      0 0 64px rgba(255, 183, 50, 0.46),
+      inset 0 0 30px rgba(209, 29, 83, 0.55);
   }
 }
 
 .animate-portal-progress {
-  animation: cosmos-portal-progress 1.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  animation: cosmos-portal-progress 2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
 
 .animate-portal-core {
@@ -197,7 +197,7 @@ section[id] {
 
 /* Focus ring clarity for keyboard users */
 :focus-visible {
-  outline: 2px solid #00e5ff;
+  outline: 2px solid #ffb732;
   outline-offset: 3px;
 }
 
@@ -207,14 +207,14 @@ section[id] {
 }
 
 ::-webkit-scrollbar-track {
-  background: #050713;
+  background: #040206;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #1b2447;
+  background: #35182b;
   border-radius: 9999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #287bff;
+  background: #f2541b;
 }

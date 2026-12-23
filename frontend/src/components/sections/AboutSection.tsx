@@ -23,13 +23,13 @@ export function AboutSection() {
           {/* Left: Option 3 — Editorial Silver-Slate Studio Portrait Card */}
           <div data-reveal className="lg:col-span-5">
             <div
-              className="relative flex h-full flex-col justify-between overflow-hidden rounded-3xl border border-[#8055FF]/45 p-4 shadow-[0_24px_60px_rgba(0,0,0,0.7)] sm:p-5"
+              className="relative flex h-full flex-col justify-between overflow-hidden rounded-3xl border border-[#D11D53]/45 p-4 shadow-[0_24px_60px_rgba(0,0,0,0.7)] sm:p-5"
               style={{
                 background:
-                  'linear-gradient(145deg, rgba(128,85,255,0.16) 0%, rgba(0,229,255,0.1) 48%, rgba(11,16,36,0.95) 100%)',
+                  'linear-gradient(145deg, rgba(209,29,83,0.16) 0%, rgba(255,183,50,0.1) 48%, rgba(18,9,18,0.95) 100%)',
               }}
             >
-              <div className="relative flex-1 overflow-hidden rounded-2xl border border-[#F5F7FF]/12 bg-[#050713]">
+              <div className="relative flex-1 overflow-hidden rounded-2xl border border-[#FFF8F0]/12 bg-[#040206]">
                 <img
                   src={RESUME_DATA.about.portraitSrc}
                   srcSet={RESUME_DATA.about.portraitSrcSet}
@@ -43,16 +43,16 @@ export function AboutSection() {
                 />
               </div>
 
-              <div className="mt-4 flex items-center justify-between gap-3 rounded-2xl border border-[#A5AEC8]/15 bg-[#050713]/85 px-4 py-3">
+              <div className="mt-4 flex items-center justify-between gap-3 rounded-2xl border border-[#C4B2BA]/15 bg-[#040206]/85 px-4 py-3">
                 <div>
-                  <h3 className="font-display text-base font-bold text-[#F5F7FF] sm:text-lg">
+                  <h3 className="font-display text-base font-bold text-[#FFF8F0] sm:text-lg">
                     {RESUME_DATA.identity.name}
                   </h3>
-                  <p className="text-xs text-[#A5AEC8]">
+                  <p className="text-xs text-[#C4B2BA]">
                     Artificial Intelligence Student
                   </p>
                 </div>
-                <span className="shrink-0 rounded-full border border-[#00E5FF]/40 bg-[#0B1024] px-3 py-1 font-mono text-[11px] font-medium text-[#00E5FF]">
+                <span className="shrink-0 rounded-full border border-[#FFB732]/40 bg-[#120912] px-3 py-1 font-mono text-[11px] font-medium text-[#FFB732]">
                   SRM &rsquo;29
                 </span>
               </div>
@@ -67,24 +67,24 @@ export function AboutSection() {
                 className="pointer-events-none absolute -bottom-16 -right-10 h-56 w-56 rounded-full opacity-25"
                 style={{
                   background:
-                    'radial-gradient(circle, rgba(0,229,255,0.4) 0%, rgba(40,123,255,0.12) 55%, transparent 75%)',
+                    'radial-gradient(circle, rgba(255,183,50,0.34) 0%, rgba(242,84,27,0.12) 55%, transparent 75%)',
                 }}
               />
 
-              <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#A5AEC8]/15 pb-5">
+              <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#C4B2BA]/15 pb-5">
                 <div className="flex items-center gap-2.5">
-                  <Sparkles className="h-5 w-5 text-[#8055FF]" aria-hidden="true" />
-                  <span className="font-display text-lg font-semibold text-[#F5F7FF]">
+                  <Sparkles className="h-5 w-5 text-[#D11D53]" aria-hidden="true" />
+                  <span className="font-display text-lg font-semibold text-[#FFF8F0]">
                     Mission Statement &amp; Focus
                   </span>
                 </div>
-                <span className="inline-flex items-center gap-1.5 rounded-full border border-[#00E5FF]/35 bg-[#050713]/80 px-3 py-1 font-mono text-[11px] font-medium text-[#00E5FF]">
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-[#FFB732]/35 bg-[#040206]/80 px-3 py-1 font-mono text-[11px] font-medium text-[#FFB732]">
                   <GraduationCap className="h-3.5 w-3.5" aria-hidden="true" />
                   Open to AI Internships
                 </span>
               </div>
 
-              <p className="mt-6 text-base leading-relaxed text-[#F5F7FF]/95 sm:text-lg sm:leading-8">
+              <p className="mt-6 text-base leading-relaxed text-[#FFF8F0]/95 sm:text-lg sm:leading-8">
                 {RESUME_DATA.about.introduction}
               </p>
 
@@ -93,12 +93,12 @@ export function AboutSection() {
                 {RESUME_DATA.about.profileFacts.map((fact) => (
                   <div
                     key={fact.label}
-                    className="rounded-2xl border border-[#A5AEC8]/15 bg-[#050713]/75 p-4"
+                    className="rounded-2xl border border-[#C4B2BA]/15 bg-[#040206]/75 p-4"
                   >
-                    <dt className="font-mono text-[11px] uppercase tracking-wider text-[#A5AEC8]">
+                    <dt className="font-mono text-[11px] uppercase tracking-wider text-[#C4B2BA]">
                       {fact.label}
                     </dt>
-                    <dd className="mt-1 font-display text-sm font-semibold text-[#F5F7FF] sm:text-base">
+                    <dd className="mt-1 font-display text-sm font-semibold text-[#FFF8F0] sm:text-base">
                       {fact.value}
                     </dd>
                   </div>
@@ -106,16 +106,16 @@ export function AboutSection() {
               </dl>
 
               {/* Languages from Resume */}
-              <div className="mt-4 rounded-2xl border border-[#A5AEC8]/15 bg-[#050713]/75 p-4">
-                <div className="flex items-center gap-2 text-xs font-medium uppercase tracking-wider text-[#A5AEC8]">
-                  <Globe2 className="h-4 w-4 text-[#00E5FF]" aria-hidden="true" />
+              <div className="mt-4 rounded-2xl border border-[#C4B2BA]/15 bg-[#040206]/75 p-4">
+                <div className="flex items-center gap-2 text-xs font-medium uppercase tracking-wider text-[#C4B2BA]">
+                  <Globe2 className="h-4 w-4 text-[#FFB732]" aria-hidden="true" />
                   <span className="font-mono">Languages</span>
                 </div>
                 <div className="mt-3 flex flex-wrap gap-2">
                   {RESUME_DATA.about.languages.map((lang) => (
                     <span
                       key={lang}
-                      className="rounded-full border border-[#287BFF]/35 bg-[#0B1024] px-3 py-1 text-xs font-medium text-[#F5F7FF]"
+                      className="rounded-full border border-[#F2541B]/35 bg-[#120912] px-3 py-1 text-xs font-medium text-[#FFF8F0]"
                     >
                       {lang}
                     </span>

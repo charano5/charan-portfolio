@@ -5,13 +5,13 @@ export default {
     extend: {
       colors: {
         space: {
-          bg: '#050713',
-          surface: '#0B1024',
-          purple: '#8055FF',
-          blue: '#287BFF',
-          cyan: '#3f6468ff',
-          white: '#F5F7FF',
-          muted: '#A5AEC8',
+          bg: '#040206',
+          surface: '#120912',
+          crimson: '#D11D53',
+          ember: '#F2541B',
+          gold: '#FFB732',
+          white: '#FFF8F0',
+          muted: '#C4B2BA',
         },
       },
       fontFamily: {

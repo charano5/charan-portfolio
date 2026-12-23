@@ -36,9 +36,9 @@ export function CertificationsSection() {
               className="cosmos-panel cosmos-panel-interactive group relative flex flex-col justify-between overflow-hidden rounded-3xl"
             >
               {/* Card Top Strip + Unobstructed Certificate Preview */}
-              <div className="border-b border-[#A5AEC8]/15 bg-[#050713] p-3">
+              <div className="border-b border-[#C4B2BA]/15 bg-[#040206] p-3">
                 <div className="mb-2.5 flex items-center justify-between px-1">
-                  <span className="inline-flex items-center gap-1.5 rounded-full border border-[#A5AEC8]/25 bg-[#0B1024] px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.18em] text-[#A5AEC8]">
+                  <span className="inline-flex items-center gap-1.5 rounded-full border border-[#C4B2BA]/25 bg-[#120912] px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.18em] text-[#C4B2BA]">
                     <Star
                       className="h-3 w-3"
                       style={{ color: cert.accent }}
@@ -51,7 +51,7 @@ export function CertificationsSection() {
                     type="button"
                     onClick={() => setSelectedCert(cert)}
                     aria-label={`Inspect ${cert.title} certificate`}
-                    className="inline-flex items-center gap-1.5 rounded-full border border-[#A5AEC8]/25 bg-[#0B1024] px-2.5 py-1 font-mono text-[10px] font-medium text-[#A5AEC8] transition-colors hover:border-[#00E5FF]/60 hover:text-[#00E5FF]"
+                    className="inline-flex items-center gap-1.5 rounded-full border border-[#C4B2BA]/25 bg-[#120912] px-2.5 py-1 font-mono text-[10px] font-medium text-[#C4B2BA] transition-colors hover:border-[#FFB732]/60 hover:text-[#FFB732]"
                   >
                     <Maximize2 className="h-3 w-3" aria-hidden="true" />
                     <span>Inspect</span>
@@ -62,7 +62,7 @@ export function CertificationsSection() {
                   type="button"
                   onClick={() => setSelectedCert(cert)}
                   aria-label={`View full certificate for ${cert.title}`}
-                  className="block w-full overflow-hidden rounded-2xl bg-[#0B1024] focus-visible:outline-none"
+                  className="block w-full overflow-hidden rounded-2xl bg-[#120912] focus-visible:outline-none"
                 >
                   <img
                     src={cert.imageSrc}
@@ -83,10 +83,10 @@ export function CertificationsSection() {
                 <div>
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <span
-                      className="inline-flex items-center gap-1.5 rounded-full border px-3 py-1 font-mono text-xs font-semibold text-[#F5F7FF]"
+                      className="inline-flex items-center gap-1.5 rounded-full border px-3 py-1 font-mono text-xs font-semibold text-[#FFF8F0]"
                       style={{
                         borderColor: `${cert.accent}45`,
-                        backgroundColor: 'rgba(5, 7, 19, 0.85)',
+                        backgroundColor: 'rgba(4, 2, 6, 0.85)',
                       }}
                     >
                       <ShieldCheck
@@ -98,33 +98,33 @@ export function CertificationsSection() {
                     </span>
 
                     {cert.issuedDate && (
-                      <span className="inline-flex items-center gap-1 font-mono text-[11px] text-[#A5AEC8]">
-                        <Calendar className="h-3 w-3 text-[#00E5FF]" aria-hidden="true" />
+                      <span className="inline-flex items-center gap-1 font-mono text-[11px] text-[#C4B2BA]">
+                        <Calendar className="h-3 w-3 text-[#FFB732]" aria-hidden="true" />
                         {cert.issuedDate}
                       </span>
                     )}
                   </div>
 
-                  <h3 className="mt-4 font-display text-lg font-bold leading-snug text-[#F5F7FF] sm:text-xl">
+                  <h3 className="mt-4 font-display text-lg font-bold leading-snug text-[#FFF8F0] sm:text-xl">
                     {cert.title}
                   </h3>
 
                   {cert.subtitle && (
-                    <p className="mt-1.5 text-sm text-[#A5AEC8]">{cert.subtitle}</p>
+                    <p className="mt-1.5 text-sm text-[#C4B2BA]">{cert.subtitle}</p>
                   )}
 
                   {cert.certificateId && (
-                    <p className="mt-2 font-mono text-[11px] text-[#A5AEC8]">
+                    <p className="mt-2 font-mono text-[11px] text-[#C4B2BA]">
                       Certificate ID: {cert.certificateId}
                     </p>
                   )}
                 </div>
 
-                <div className="mt-6 flex flex-wrap items-center gap-2.5 border-t border-[#A5AEC8]/15 pt-4">
+                <div className="mt-6 flex flex-wrap items-center gap-2.5 border-t border-[#C4B2BA]/15 pt-4">
                   <button
                     type="button"
                     onClick={() => setSelectedCert(cert)}
-                    className="inline-flex min-h-[42px] flex-1 items-center justify-center gap-2 rounded-full border border-[#00E5FF]/45 bg-[#050713]/90 px-4 py-2 text-xs font-semibold text-[#00E5FF] transition-colors hover:bg-[#00E5FF] hover:text-[#050713] sm:text-sm"
+                    className="inline-flex min-h-[42px] flex-1 items-center justify-center gap-2 rounded-full border border-[#FFB732]/45 bg-[#040206]/90 px-4 py-2 text-xs font-semibold text-[#FFB732] transition-colors hover:bg-[#FFB732] hover:text-[#040206] sm:text-sm"
                   >
                     <span>View Certificate</span>
                   </button>
@@ -134,7 +134,7 @@ export function CertificationsSection() {
                       href={cert.verifyUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex min-h-[42px] items-center justify-center gap-1.5 rounded-full border border-[#A5AEC8]/25 bg-[#050713]/90 px-4 py-2 text-xs font-medium text-[#F5F7FF] transition-colors hover:border-[#00E5FF]/55 hover:text-[#00E5FF] sm:text-sm"
+                      className="inline-flex min-h-[42px] items-center justify-center gap-1.5 rounded-full border border-[#C4B2BA]/25 bg-[#040206]/90 px-4 py-2 text-xs font-medium text-[#FFF8F0] transition-colors hover:border-[#FFB732]/55 hover:text-[#FFB732] sm:text-sm"
                     >
                       <span>Verify</span>
                       <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />

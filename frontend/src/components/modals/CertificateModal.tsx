@@ -46,10 +46,10 @@ export function CertificateModal({ certificate, onClose }: CertificateModalProps
       <div
         aria-hidden="true"
         onClick={onClose}
-        className="fixed inset-0 bg-[#050713]/85 backdrop-blur-sm"
+        className="fixed inset-0 bg-[#040206]/85 backdrop-blur-sm"
       />
 
-      <div className="cosmos-panel relative z-10 max-h-[92svh] w-full max-w-3xl overflow-y-auto rounded-3xl border-[#00E5FF]/30 p-5 sm:p-8">
+      <div className="cosmos-panel relative z-10 max-h-[92svh] w-full max-w-3xl overflow-y-auto rounded-3xl border-[#FFB732]/30 p-5 sm:p-8">
         <div className="flex items-start justify-between gap-4">
           <div>
             <span
@@ -64,12 +64,12 @@ export function CertificateModal({ certificate, onClose }: CertificateModalProps
             </span>
             <h3
               id="certificate-modal-title"
-              className="mt-3 font-display text-xl font-bold text-[#F5F7FF] sm:text-2xl"
+              className="mt-3 font-display text-xl font-bold text-[#FFF8F0] sm:text-2xl"
             >
               {certificate.title}
             </h3>
             {certificate.subtitle && (
-              <p className="mt-1 text-sm text-[#A5AEC8]">{certificate.subtitle}</p>
+              <p className="mt-1 text-sm text-[#C4B2BA]">{certificate.subtitle}</p>
             )}
           </div>
 
@@ -78,13 +78,13 @@ export function CertificateModal({ certificate, onClose }: CertificateModalProps
             type="button"
             onClick={onClose}
             aria-label="Close certificate view"
-            className="inline-flex min-h-[44px] min-w-[44px] shrink-0 items-center justify-center rounded-full border border-[#A5AEC8]/25 bg-[#050713] text-[#A5AEC8] transition-colors hover:border-[#00E5FF]/60 hover:text-[#F5F7FF]"
+            className="inline-flex min-h-[44px] min-w-[44px] shrink-0 items-center justify-center rounded-full border border-[#C4B2BA]/25 bg-[#040206] text-[#C4B2BA] transition-colors hover:border-[#FFB732]/60 hover:text-[#FFF8F0]"
           >
             <X className="h-5 w-5" aria-hidden="true" />
           </button>
         </div>
 
-        <div className="mt-5 overflow-hidden rounded-2xl border border-[#A5AEC8]/20 bg-[#050713] p-2 sm:p-3">
+        <div className="mt-5 overflow-hidden rounded-2xl border border-[#C4B2BA]/20 bg-[#040206] p-2 sm:p-3">
           <img
             src={certificate.imageSrc}
             srcSet={certificate.imageSrcSet}
@@ -96,16 +96,16 @@ export function CertificateModal({ certificate, onClose }: CertificateModalProps
           />
         </div>
 
-        <div className="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-[#A5AEC8]/15 pt-5">
-          <div className="flex flex-wrap items-center gap-3 text-xs text-[#A5AEC8]">
+        <div className="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-[#C4B2BA]/15 pt-5">
+          <div className="flex flex-wrap items-center gap-3 text-xs text-[#C4B2BA]">
             {certificate.issuedDate && (
-              <span className="inline-flex items-center gap-1.5 rounded-full border border-[#A5AEC8]/20 bg-[#050713]/80 px-3 py-1 font-mono">
-                <Calendar className="h-3.5 w-3.5 text-[#00E5FF]" aria-hidden="true" />
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-[#C4B2BA]/20 bg-[#040206]/80 px-3 py-1 font-mono">
+                <Calendar className="h-3.5 w-3.5 text-[#FFB732]" aria-hidden="true" />
                 Issued {certificate.issuedDate}
               </span>
             )}
             {certificate.certificateId && (
-              <span className="rounded-full border border-[#A5AEC8]/20 bg-[#050713]/80 px-3 py-1 font-mono">
+              <span className="rounded-full border border-[#C4B2BA]/20 bg-[#040206]/80 px-3 py-1 font-mono">
                 ID: {certificate.certificateId}
               </span>
             )}
@@ -117,7 +117,7 @@ export function CertificateModal({ certificate, onClose }: CertificateModalProps
                 href={certificate.verifyUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-[#00E5FF]/45 bg-[#050713] px-5 py-2 text-sm font-semibold text-[#00E5FF] transition-colors hover:bg-[#00E5FF] hover:text-[#050713]"
+                className="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-[#FFB732]/45 bg-[#040206] px-5 py-2 text-sm font-semibold text-[#FFB732] transition-colors hover:bg-[#FFB732] hover:text-[#040206]"
               >
                 <span>Verify Credential</span>
                 <ExternalLink className="h-4 w-4" aria-hidden="true" />
@@ -126,7 +126,7 @@ export function CertificateModal({ certificate, onClose }: CertificateModalProps
             <button
               type="button"
               onClick={onClose}
-              className="inline-flex min-h-[44px] items-center rounded-full bg-[#00E5FF] px-5 py-2 text-sm font-semibold text-[#050713] transition-opacity hover:opacity-90"
+              className="inline-flex min-h-[44px] items-center rounded-full bg-[#FFB732] px-5 py-2 text-sm font-semibold text-[#040206] transition-opacity hover:opacity-90"
             >
               Close
             </button>

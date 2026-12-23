@@ -45,7 +45,7 @@ export function Navbar({ activeSection, onNavigate }: NavbarProps) {
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-colors duration-300 ${
         scrolled || mobileOpen
-          ? 'border-b border-[#A5AEC8]/15 bg-[#050713]/85 backdrop-blur-md'
+          ? 'border-b border-[#C4B2BA]/15 bg-[#040206]/85 backdrop-blur-md'
           : 'border-b border-transparent bg-transparent'
       }`}
     >
@@ -64,12 +64,12 @@ export function Navbar({ activeSection, onNavigate }: NavbarProps) {
         >
           <span
             aria-hidden="true"
-            className="relative flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-[#00E5FF]/40 bg-[#0B1024] shadow-[0_0_16px_rgba(0,229,255,0.22)] transition-transform duration-300 group-hover:scale-105"
+            className="relative flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-[#FFB732]/40 bg-[#120912] shadow-[0_0_16px_rgba(255,183,50,0.22)] transition-transform duration-300 group-hover:scale-105"
           >
-            <span className="h-2.5 w-2.5 rounded-full bg-gradient-to-tr from-[#8055FF] via-[#287BFF] to-[#00E5FF]" />
-            <span className="absolute inset-1 rounded-full border border-[#8055FF]/40" />
+            <span className="h-2.5 w-2.5 rounded-full bg-gradient-to-tr from-[#D11D53] via-[#F2541B] to-[#FFB732]" />
+            <span className="absolute inset-1 rounded-full border border-[#D11D53]/40" />
           </span>
-          <span className="font-display text-sm font-semibold tracking-wider text-[#F5F7FF] sm:text-base">
+          <span className="font-display text-sm font-semibold tracking-wider text-[#FFF8F0] sm:text-base">
             CHARAN SAI
           </span>
         </a>
@@ -89,8 +89,8 @@ export function Navbar({ activeSection, onNavigate }: NavbarProps) {
                   }}
                   className={`relative inline-flex min-h-[40px] items-center rounded-full px-2.5 py-1.5 text-xs font-medium tracking-wide transition-colors lg:px-3.5 lg:text-sm ${
                     isActive
-                      ? 'bg-[#0B1024] text-[#00E5FF] shadow-[inset_0_0_0_1px_rgba(0,229,255,0.4),0_0_18px_rgba(0,229,255,0.16)]'
-                      : 'text-[#A5AEC8] hover:bg-[#0B1024]/70 hover:text-[#F5F7FF]'
+                      ? 'bg-[#120912] text-[#FFB732] shadow-[inset_0_0_0_1px_rgba(255,183,50,0.42),0_0_18px_rgba(255,183,50,0.16)]'
+                      : 'text-[#C4B2BA] hover:bg-[#120912]/70 hover:text-[#FFF8F0]'
                   }`}
                 >
                   {item.label}
@@ -108,10 +108,10 @@ export function Navbar({ activeSection, onNavigate }: NavbarProps) {
           aria-controls="mobile-nav-drawer"
           aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
           onClick={() => setMobileOpen((prev) => !prev)}
-          className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-xl border border-[#A5AEC8]/20 bg-[#0B1024]/80 text-[#F5F7FF] transition-colors hover:border-[#00E5FF]/50 md:hidden"
+          className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-xl border border-[#C4B2BA]/20 bg-[#120912]/80 text-[#FFF8F0] transition-colors hover:border-[#FFB732]/50 md:hidden"
         >
           {mobileOpen ? (
-            <X className="h-5 w-5 text-[#00E5FF]" aria-hidden="true" />
+            <X className="h-5 w-5 text-[#FFB732]" aria-hidden="true" />
           ) : (
             <Menu className="h-5 w-5" aria-hidden="true" />
           )}
@@ -122,7 +122,7 @@ export function Navbar({ activeSection, onNavigate }: NavbarProps) {
       {mobileOpen && (
         <div
           id="mobile-nav-drawer"
-          className="border-t border-[#A5AEC8]/15 bg-[#050713]/95 px-4 pb-6 pt-3 backdrop-blur-md md:hidden"
+          className="border-t border-[#C4B2BA]/15 bg-[#040206]/95 px-4 pb-6 pt-3 backdrop-blur-md md:hidden"
         >
           <ul className="flex flex-col gap-1.5">
             {NAV_ITEMS.map((item) => {
@@ -138,15 +138,15 @@ export function Navbar({ activeSection, onNavigate }: NavbarProps) {
                     }}
                     className={`flex min-h-[46px] items-center justify-between rounded-xl px-4 text-sm font-medium transition-colors ${
                       isActive
-                        ? 'border border-[#00E5FF]/40 bg-[#0B1024] text-[#00E5FF]'
-                        : 'text-[#A5AEC8] hover:bg-[#0B1024]/70 hover:text-[#F5F7FF]'
+                        ? 'border border-[#FFB732]/40 bg-[#120912] text-[#FFB732]'
+                        : 'text-[#C4B2BA] hover:bg-[#120912]/70 hover:text-[#FFF8F0]'
                     }`}
                   >
                     <span>{item.label}</span>
                     {isActive && (
                       <span
                         aria-hidden="true"
-                        className="h-2 w-2 rounded-full bg-[#00E5FF] shadow-[0_0_8px_#00E5FF]"
+                        className="h-2 w-2 rounded-full bg-[#FFB732] shadow-[0_0_8px_#FFB732]"
                       />
                     )}
                   </a>
