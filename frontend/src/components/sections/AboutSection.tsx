@@ -31,7 +31,7 @@ export function AboutSection() {
             >
               <div className="relative flex-1 overflow-hidden rounded-2xl border border-[#FFF8F0]/12 bg-[#040206]">
                 <img
-                  src={RESUME_DATA.about.portraitSrc}
+                  src={RESUME_DATA.about.portraitSrc}.replace(/^\//, import.meta.env.BASE_URL)
                   srcSet={RESUME_DATA.about.portraitSrcSet}
                   sizes="(max-width: 1023px) 100vw, 440px"
                   alt={RESUME_DATA.about.portraitAlt}
