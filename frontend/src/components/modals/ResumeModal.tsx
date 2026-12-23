@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { createPortal } from 'react-dom';
 import { ExternalLink, FileText, X } from 'lucide-react';
-import { RESUME_DATA } from '../../data/resume';
+import { RESUME_DATA, publicAsset } from '../../data/resume';
 
 interface ResumeModalProps {
   isOpen: boolean;
@@ -98,8 +98,8 @@ export function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
         <div className="overflow-y-auto bg-[#040206]/75 p-3 sm:p-6">
           <div className="mx-auto max-w-3xl rounded-2xl bg-white p-2 pb-5 shadow-[0_24px_64px_rgba(0,0,0,0.65)] sm:p-4 sm:pb-8">
             <img
-              src="/images/resume/resume-page.webp"
-              srcSet="/images/resume/resume-page-sm.webp 760w, /images/resume/resume-page.webp 1440w"
+              src={publicAsset('images/resume/resume-page.webp')}
+              srcSet={`${publicAsset('images/resume/resume-page-sm.webp')} 760w, ${publicAsset('images/resume/resume-page.webp')} 1440w`}
               sizes="(max-width: 640px) 100vw, 768px"
               alt="Full-page resume of C P Charan Sai"
               width={1440}

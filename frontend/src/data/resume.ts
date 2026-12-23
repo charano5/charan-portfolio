@@ -99,6 +99,14 @@ export interface CertificationEntry {
   accent: string;
 }
 
+const ASSET_BASE = import.meta.env.BASE_URL.endsWith('/')
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
+
+export function publicAsset(path: string): string {
+  return `${ASSET_BASE}${path.replace(/^\/+/, '')}`;
+}
+
 export const NAV_ITEMS: NavItem[] = [
   { id: 'home', label: 'Home' },
   { id: 'about', label: 'About' },
@@ -116,13 +124,12 @@ export const RESUME_DATA = {
     subtitle: 'Artificial Intelligence Student | Aspiring AI Engineer',
     heroIntroduction:
       'I am a B.Tech Artificial Intelligence student passionate about building intelligent systems, exploring Generative AI and developing technology-driven solutions to real-world problems.',
-    resumeHref: '/resume.pdf',
+    resumeHref: publicAsset('resume.pdf'),
   },
   about: {
     originTitle: 'My Origin',
-    portraitSrc: '/images/profile/charan-editorial.webp',
-    portraitSrcSet:
-      '/images/profile/charan-editorial-sm.webp 400w, /images/profile/charan-editorial.webp 720w',
+    portraitSrc: publicAsset('images/profile/charan-editorial.webp'),
+    portraitSrcSet: `${publicAsset('images/profile/charan-editorial-sm.webp')} 400w, ${publicAsset('images/profile/charan-editorial.webp')} 720w`,
     portraitAlt:
       'Editorial silver-slate portrait of C P Charan Sai in a black blazer',
     portraitWidth: 720,
@@ -399,8 +406,8 @@ export const RESUME_DATA = {
       keyLearning:
         'This project taught me how AI can be applied to a real everyday need and why clear, grounded, reliable responses matter.',
       technologies: ['Python', 'RAG', 'Large Language Models'],
-      imageSrc: '/images/projects/project-tourist.webp',
-      imageSrcSet: '/images/projects/project-tourist-sm.webp 480w, /images/projects/project-tourist.webp 800w',
+      imageSrc: publicAsset('images/projects/project-tourist.webp'),
+      imageSrcSet: `${publicAsset('images/projects/project-tourist-sm.webp')} 480w, ${publicAsset('images/projects/project-tourist.webp')} 800w`,
       imageAlt:
         'AI Tourist Assistant web interface showing natural-language trip planning and Retrieval-Augmented Generation recommendations',
       planetAccent: '#FFB732',
@@ -461,8 +468,8 @@ export const RESUME_DATA = {
       keyLearning:
         'Through it, I learned how to design a clear user flow, manage records reliably in a database, and break a larger problem into smaller parts.',
       technologies: ['Java', 'Spring Boot', 'SQL', 'HTML'],
-      imageSrc: '/images/projects/project-campus.webp',
-      imageSrcSet: '/images/projects/project-campus-sm.webp 480w, /images/projects/project-campus.webp 800w',
+      imageSrc: publicAsset('images/projects/project-campus.webp'),
+      imageSrcSet: `${publicAsset('images/projects/project-campus-sm.webp')} 480w, ${publicAsset('images/projects/project-campus.webp')} 800w`,
       imageAlt:
         'Campus Complaint Management System web dashboard with separate student complaint submission portal and staff status table',
       planetAccent: '#F2541B',
@@ -519,8 +526,8 @@ export const RESUME_DATA = {
       keyLearning:
         'Helped me practise organising technical content effectively, presenting my work clearly, and continuously iterating as I build new projects.',
       technologies: ['HTML', 'Git', 'GitHub'],
-      imageSrc: '/images/projects/project-portfolio.webp',
-      imageSrcSet: '/images/projects/project-portfolio-sm.webp 480w, /images/projects/project-portfolio.webp 800w',
+      imageSrc: publicAsset('images/projects/project-portfolio.webp'),
+      imageSrcSet: `${publicAsset('images/projects/project-portfolio-sm.webp')} 480w, ${publicAsset('images/projects/project-portfolio.webp')} 800w`,
       imageAlt:
         'Personal Portfolio website home view featuring interactive 3D AI universe planet and navigation',
       planetAccent: '#D11D53',
@@ -574,8 +581,8 @@ export const RESUME_DATA = {
       id: 'anthropic-ai-fluency',
       title: 'AI Fluency: Framework & Foundations',
       issuer: 'Anthropic',
-      imageSrc: '/images/certificates/cert-anthropic.webp',
-      imageSrcSet: '/images/certificates/cert-anthropic-sm.webp 420w, /images/certificates/cert-anthropic.webp 678w',
+      imageSrc: publicAsset('images/certificates/cert-anthropic.webp'),
+      imageSrcSet: `${publicAsset('images/certificates/cert-anthropic-sm.webp')} 420w, ${publicAsset('images/certificates/cert-anthropic.webp')} 678w`,
       imageAlt:
         'Certificate of Completion awarded to Charan Sai for AI Fluency: Framework & Foundations by Anthropic',
       imageWidth: 678,
@@ -591,8 +598,8 @@ export const RESUME_DATA = {
       issuedDate: 'July 13, 2026',
       certificateId: '98bt6d5moa',
       verifyUrl: 'https://academy.openai.com/public/certificate/98bt6d5moa',
-      imageSrc: '/images/certificates/cert-openai.webp',
-      imageSrcSet: '/images/certificates/cert-openai-sm.webp 420w, /images/certificates/cert-openai.webp 610w',
+      imageSrc: publicAsset('images/certificates/cert-openai.webp'),
+      imageSrcSet: `${publicAsset('images/certificates/cert-openai-sm.webp')} 420w, ${publicAsset('images/certificates/cert-openai.webp')} 610w`,
       imageAlt:
         'OpenAI Academy Course Completion Certificate awarded to Charan Sai for AI Foundations on July 13, 2026',
       imageWidth: 610,
@@ -608,8 +615,8 @@ export const RESUME_DATA = {
       issuedDate: 'Feb 02, 2026',
       verifyUrl:
         'https://www.credly.com/badges/82011a49-0ad8-4fd3-92ea-b4b71e86265c',
-      imageSrc: '/images/certificates/cert-ibm.webp',
-      imageSrcSet: '/images/certificates/cert-ibm-sm.webp 420w, /images/certificates/cert-ibm.webp 1118w',
+      imageSrc: publicAsset('images/certificates/cert-ibm.webp'),
+      imageSrcSet: `${publicAsset('images/certificates/cert-ibm-sm.webp')} 420w, ${publicAsset('images/certificates/cert-ibm.webp')} 1118w`,
       imageAlt:
         'IBM SkillsBuild certificate awarded to Charan Sai for Getting Started with Artificial Intelligence on Feb 02, 2026',
       imageWidth: 1118,
