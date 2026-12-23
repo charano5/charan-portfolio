@@ -18,10 +18,6 @@ function shouldSkipIntro(): boolean {
   } catch {
     // Ignore storage access errors in restricted modes
   }
-  const navEntry = performance.getEntriesByType('navigation')[0] as
-    | PerformanceNavigationTiming
-    | undefined;
-  if (navEntry?.type === 'reload') return true;
   if (window.location.hash && window.location.hash !== '#home') return true;
   return false;
 }
@@ -31,6 +27,16 @@ export function UniverseEntry({ onComplete }: UniverseEntryProps) {
   const [phase, setPhase] = useState<GargantuaPhase | 'done'>(() =>
     shouldSkipIntro() ? 'done' : 'entering',
   );
+
+  // Lock background scroll while entry gate is active
+  useEffect(() => {
+    if (phase === 'done') return;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => {
+      document.body.style.overflow = prevOverflow;
+    };
+  }, [phase]);
 
   useEffect(() => {
     if (phase === 'done') {
@@ -48,15 +54,14 @@ export function UniverseEntry({ onComplete }: UniverseEntryProps) {
         if (event.key === 'Escape') {
           setPhase('exiting');
         } else if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
           setPhase('bursting');
         }
       };
       window.addEventListener('keydown', onKeyDown);
-      const burstTimer = window.setTimeout(() => setPhase('bursting'), 2000);
 
       return () => {
         window.removeEventListener('keydown', onKeyDown);
-        window.clearTimeout(burstTimer);
       };
     }
 
@@ -107,9 +112,9 @@ export function UniverseEntry({ onComplete }: UniverseEntryProps) {
 
   return (
     <div
-      role="status"
-      aria-live="polite"
-      aria-label="Entering Charan's Universe"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Enter Charan's Universe"
       className={`fixed inset-0 z-[70] flex flex-col items-center justify-center overflow-hidden bg-black px-4 transition-all duration-700 ease-out ${
         isExiting
           ? 'pointer-events-none scale-[1.06] opacity-0'
@@ -139,7 +144,7 @@ export function UniverseEntry({ onComplete }: UniverseEntryProps) {
         className="relative z-10 h-44 w-44 sm:h-52 sm:w-52"
       />
 
-      {/* Entry Typography & Warm Progress Horizon */}
+      {/* Entry Typography & Interactive Trigger */}
       <div
         className={`relative z-10 mt-6 flex max-w-md flex-col items-center text-center transition-all duration-500 ease-out ${
           !isEntering
@@ -148,29 +153,30 @@ export function UniverseEntry({ onComplete }: UniverseEntryProps) {
         }`}
       >
         <span className="font-mono text-[11px] uppercase tracking-[0.26em] text-[#FFB732]">
-          Event Horizon Active
+          Event Horizon Ready
         </span>
 
         <p className="mt-3 font-display text-2xl font-bold tracking-tight text-[#FFF5E1] sm:text-3xl">
-          Entering Charan&apos;s Universe
+          Charan&apos;s AI Universe
         </p>
 
         <p className="mt-1.5 text-xs tracking-wide text-[#C9B8C2] sm:text-sm">
           C P Charan Sai · Artificial Intelligence Portfolio
         </p>
 
-        {/* GPU-composited progress horizon */}
-        <div className="mt-6 h-0.5 w-52 overflow-hidden rounded-full bg-[#140A14] sm:w-64">
-          <div className="animate-portal-progress h-full w-full origin-left rounded-full bg-gradient-to-r from-[#7A206E] via-[#F2541B] to-[#FFD166]" />
-        </div>
+        {/* Subtle warm horizon divider */}
+        <div
+          aria-hidden="true"
+          className="mt-6 h-px w-48 bg-gradient-to-r from-transparent via-[#FFB732]/60 to-transparent sm:w-60"
+        />
 
         <button
           type="button"
           onClick={() => setPhase('bursting')}
-          className="mt-6 inline-flex min-h-[42px] items-center gap-2 rounded-full border border-[#FFB732]/35 bg-black/80 px-5 py-2 text-xs font-medium text-[#EBDAD0] transition-colors hover:border-[#FFB732]/75 hover:text-[#FFD166]"
+          className="mt-6 inline-flex min-h-[46px] cursor-pointer items-center gap-2.5 rounded-full border border-[#FFB732]/60 bg-[#120912]/90 px-6 py-2.5 text-xs font-semibold uppercase tracking-[0.14em] text-[#FFF5E1] shadow-[0_0_28px_rgba(255,183,50,0.22),inset_0_0_16px_rgba(209,29,83,0.2)] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#FFB732] hover:bg-[#FFB732] hover:text-[#040206] hover:shadow-[0_0_36px_rgba(255,183,50,0.45)] sm:text-sm"
         >
-          <span>Enter Universe</span>
-          <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+          <span>Enter Into Universe</span>
+          <ArrowRight className="h-4 w-4" aria-hidden="true" />
         </button>
       </div>
 
