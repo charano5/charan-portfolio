@@ -28,15 +28,60 @@ export function UniverseEntry({ onComplete }: UniverseEntryProps) {
     shouldSkipIntro() ? 'done' : 'entering',
   );
 
-  // Lock background scroll while entry gate is active
+  const isActive = phase !== 'done';
+
+  // Lock background scroll (html + body + wheel/touch/keys) until entry completes
   useEffect(() => {
-    if (phase === 'done') return;
-    const prevOverflow = document.body.style.overflow;
-    document.body.style.overflow = 'hidden';
-    return () => {
-      document.body.style.overflow = prevOverflow;
+    if (!isActive) return;
+
+    const html = document.documentElement;
+    const body = document.body;
+    const prevHtmlOverflow = html.style.overflow;
+    const prevHtmlOverscroll = html.style.overscrollBehavior;
+    const prevHtmlScrollBehavior = html.style.scrollBehavior;
+    const prevBodyOverflow = body.style.overflow;
+    const prevBodyOverscroll = body.style.overscrollBehavior;
+
+    html.style.scrollBehavior = 'auto';
+    window.scrollTo(0, 0);
+    html.style.overflow = 'hidden';
+    html.style.overscrollBehavior = 'none';
+    body.style.overflow = 'hidden';
+    body.style.overscrollBehavior = 'none';
+
+    const preventScroll = (event: Event) => {
+      event.preventDefault();
     };
-  }, [phase]);
+
+    const preventScrollKeys = (event: KeyboardEvent) => {
+      if (
+        event.key === 'ArrowDown' ||
+        event.key === 'ArrowUp' ||
+        event.key === 'PageDown' ||
+        event.key === 'PageUp' ||
+        event.key === 'Home' ||
+        event.key === 'End' ||
+        event.key === ' '
+      ) {
+        event.preventDefault();
+      }
+    };
+
+    window.addEventListener('wheel', preventScroll, { passive: false });
+    window.addEventListener('touchmove', preventScroll, { passive: false });
+    window.addEventListener('keydown', preventScrollKeys);
+
+    return () => {
+      window.removeEventListener('wheel', preventScroll);
+      window.removeEventListener('touchmove', preventScroll);
+      window.removeEventListener('keydown', preventScrollKeys);
+      html.style.overflow = prevHtmlOverflow;
+      html.style.overscrollBehavior = prevHtmlOverscroll;
+      html.style.scrollBehavior = prevHtmlScrollBehavior;
+      body.style.overflow = prevBodyOverflow;
+      body.style.overscrollBehavior = prevBodyOverscroll;
+    };
+  }, [isActive]);
 
   useEffect(() => {
     if (phase === 'done') {
@@ -115,7 +160,7 @@ export function UniverseEntry({ onComplete }: UniverseEntryProps) {
       role="dialog"
       aria-modal="true"
       aria-label="Enter Charan's Universe"
-      className={`fixed inset-0 z-[70] flex flex-col items-center justify-center overflow-hidden bg-black px-4 transition-all duration-700 ease-out ${
+      className={`fixed inset-0 z-[70] flex flex-col items-center justify-center overflow-hidden overscroll-none touch-none bg-black px-4 transition-all duration-700 ease-out ${
         isExiting
           ? 'pointer-events-none scale-[1.06] opacity-0'
           : 'scale-100 opacity-100'
